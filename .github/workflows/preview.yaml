@@ -33,7 +33,7 @@ jobs:
             echo "EOF"
           } >> $GITHUB_OUTPUT
 
-      - uses: kayac/ecspresso@2c38c148ea49af35672cb0e8420d443006dd4a40 # v2.6.4
+      - uses: kayac/ecspresso@323fc2729b80c0820d7a6b01f5eda2f95ef3bb34 # v2.7.1
         with:
           version: v2.6.4
       - id: ecspresso-diff-ui
